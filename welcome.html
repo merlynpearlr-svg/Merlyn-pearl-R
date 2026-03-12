@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome</title>
+</head>
+<body>
+    <h1 id="welcome-msg"></h1>
+    <button onclick="goThankYou()">Continue</button>
+
+    <script>
+        const username = sessionStorage.getItem("username");
+        if(!username) {
+            // If no user, redirect to sign up
+            window.location.href = "index.html";
+        } else {
+            document.getElementById("welcome-msg").innerText = `Welcome, ${username}!`;
+        }
+
+        function goThankYou() {
+            window.location.href = "thankyou.html";
+        }
+    </script>
+</body>
+</html>

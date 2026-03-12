@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Out</title>
+    <style>
+        body { font-family: Arial; text-align:center; padding-top:50px; }
+        button { padding: 10px 20px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Are you sure you want to sign out?</h1>
+    <button onclick="signOut()">Sign Out</button>
+
+    <script>
+        function signOut() {
+            // Clear all saved user info
+            sessionStorage.clear();
+
+            // Redirect to Sign In / Sign Up page
+            window.location.href = "index.html";
+        }
+    </script>
+</body>
+</html>
